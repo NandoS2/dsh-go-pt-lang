@@ -19,7 +19,7 @@
 library;
 
 /// GitHub repository the releases live in.
-const updateRepo = 'NandoS2/dsh-go-pt';
+const updateRepo = 'NandoS2/dsh-go-pt-lang';
 
 /// `releases/latest` of the REST API: tag, notes, assets with sizes and
 /// SHA-256 digests. Unauthenticated: 60 requests per hour per IP.
